@@ -572,7 +572,7 @@ export const content: Record<Locale, Content> = {
               "AWS-ready (Lambda handler and SAM template, linted in CI) but not deployed, so it costs nothing.",
             ],
             outcome:
-              "40 passing tests and a verified end-to-end call with a real Auth0 token. Built with Claude Code and Codex.",
+              "62 passing tests and a verified end-to-end call with a real Auth0 token. Built with Claude Code and Codex.",
           },
           image: "/projects/lead-qualifier-api.webp",
           code: repos.leadQualifier,
@@ -1012,7 +1012,7 @@ export const content: Record<Locale, Content> = {
               "Listo para AWS (handler de Lambda y plantilla SAM, validada en CI) pero sin desplegar, así que no cuesta nada.",
             ],
             outcome:
-              "40 tests pasando y una llamada de punta a punta verificada con un token real de Auth0. Construido con Claude Code y Codex.",
+              "62 tests pasando y una llamada de punta a punta verificada con un token real de Auth0. Construido con Claude Code y Codex.",
           },
           image: "/projects/lead-qualifier-api.webp",
           code: repos.leadQualifier,
