@@ -10,7 +10,6 @@ export const localePath = (l: Locale) => (l === "en" ? "/" : "/es");
 
 export const links = {
   upwork: "https://www.upwork.com/freelancers/~019cbbd63fe3a1e4b9",
-  workana: "https://www.workana.com/freelancer/6b18b18dd3587c88334bd58e0e96b19d",
   github: "https://github.com/andresListorti",
   linkedin: "https://www.linkedin.com/in/andres-listorti-177485240/",
   email: "andreslistorti@gmail.com",
@@ -119,8 +118,7 @@ type Content = {
   meta: { title: string; description: string; ogLocale: string };
   nav: { href: string; label: string }[];
   ui: {
-    hireMe: string;
-    hireOptions: { upwork: string; workana: string };
+    contactMe: string;
     toTop: string;
     themeLabel: string;
     langSwitch: string;
@@ -131,7 +129,7 @@ type Content = {
     badge: string;
     role: string;
     lead: string;
-    upwork: string;
+    contact: string;
     email: string;
     resume: string;
     location: string;
@@ -206,7 +204,6 @@ type Content = {
     eyebrow: string;
     title: string;
     body: string;
-    upwork: string;
     resumeLabel: string;
     channels: { label: string; value: string; href: string }[];
   };
@@ -247,8 +244,7 @@ export const content: Record<Locale, Content> = {
       { href: "#contact", label: "Contact" },
     ],
     ui: {
-      hireMe: "Hire me",
-      hireOptions: { upwork: "Hire me on Upwork", workana: "Hire me on Workana" },
+      contactMe: "Contact me",
       toTop: "back to top",
       themeLabel: "Toggle color theme",
       langSwitch: "ES",
@@ -256,28 +252,27 @@ export const content: Record<Locale, Content> = {
       sectionsLabel: "Sections",
     },
     hero: {
-      badge: "Taking new projects: websites, apps & AI automations",
+      badge: "Open to remote roles and projects",
       role: "AI-native full stack engineer",
       lead: "I build websites, custom business apps and AI automations with the latest AI tools, so you get a working product in days or weeks, not months.",
-      upwork: "Hire me",
+      contact: "Contact me",
       email: "Email",
       resume: "Resume",
       location: "Buenos Aires · GMT-3",
     },
     about: {
       eyebrow: "About",
-      title: "A builder who spent fifteen years as a lawyer first.",
-      p1: "I've practiced business law since 2010 and have been building digital products since 2020. Today I work AI-native: AI tools do most of the building, and I own the result, from the plan to the product running live. I build for businesses in any niche: stores, services, professionals and startups.",
-      p2: "The legal background isn't a footnote. It's why I scope work carefully, think about what can go wrong, and explain decisions clearly to clients who aren't technical.",
+      title: "I build with AI. I own the result.",
+      p1: "I build websites, custom apps and AI automations, working AI-native: agents like Claude Code and Codex write most of the code, and I direct them, review their work and answer for it, from the plan to the product running live. I've been building software since 2020, for businesses in any niche: stores, services, professionals and startups.",
+      p2: "I started out as a business lawyer, and it shows in how I work: I scope carefully, think about what can go wrong and explain decisions clearly to people who aren't technical.",
       tiles: [
-        { label: "Law", value: "Since 2010", sub: "Business law · Universidad de Belgrano" },
         { label: "Building", value: "Since 2020", sub: "AI-native · React & Next.js certs" },
+        { label: "Law", value: "2010–2020", sub: "Business law · Universidad de Belgrano" },
         { label: "Languages", value: "English C1 · Spanish native" },
-        { label: "Works with", value: "Next.js · Node · Java/Spring · Firebase" },
+        { label: "Works with", value: "Next.js · Node · Python · Firebase" },
       ],
     },
     stats: [
-      { value: 15, suffix: "+", label: "years practicing business law" },
       { value: 6, suffix: "+", label: "years building software" },
       { value: 3, suffix: "", label: "products running in production" },
       { value: 4, suffix: "", label: "AI coding agents in my daily loop" },
@@ -298,7 +293,7 @@ export const content: Record<Locale, Content> = {
         { name: "Websites & landing pages", body: "Fast, mobile-first sites that load quickly and rank: from a one-page landing to a full company site on your own domain.", deliverables: ["live in days, not months", "SEO and analytics ready", "WhatsApp and contact forms wired in"] },
         { name: "Custom business apps", body: "Apps shaped around how your business actually works: online stores, booking, pricing and stock tools, client portals and dashboards.", deliverables: ["login, database and admin panel", "payments with Mercado Pago or Stripe", "built for your niche"] },
         { name: "AI assistants & automations", body: "Chatbots and agents that answer clients, capture leads and draft content, with a human approval step where it matters.", deliverables: ["website, Instagram or WhatsApp", "Gemini, OpenAI or Claude", "human-in-the-loop by design"] },
-        { name: "AI visuals & legal-aware delivery", body: "Product photos, social media assets and short promo videos made with AI, plus plain-language notes on data and terms of service from a practicing lawyer.", deliverables: ["Nano Banana and Higgsfield visuals", "privacy-aware by default (GDPR / Ley 25.326)", "bilingual EN / ES"] },
+        { name: "AI visuals & legal-aware delivery", body: "Product photos, social media assets and short promo videos made with AI, plus plain-language notes on data and terms of service, backed by a business law background.", deliverables: ["Nano Banana and Higgsfield visuals", "privacy-aware by default (GDPR / Ley 25.326)", "bilingual EN / ES"] },
       ],
     },
     console: {
@@ -424,7 +419,7 @@ export const content: Record<Locale, Content> = {
           body: "Clients and compliance teams need to understand what an AI feature does. I document behavior, limits and failure modes in plain language, in English and Spanish.",
         },
       ],
-      note: "I'm a practicing lawyer in Argentina, not a certified privacy officer; for regulated work I collaborate with the client's legal team.",
+      note: "I'm a lawyer by training, registered in Argentina but no longer in active practice, and not a certified privacy officer; for regulated work I collaborate with the client's legal team.",
     },
     work: {
       eyebrow: "Selected work",
@@ -493,7 +488,7 @@ export const content: Record<Locale, Content> = {
           stack: ["Next.js 16", "React 19", "TypeScript", "Firebase", "Mercado Pago", "docx", "Vitest"],
           caseStudy: {
             problem:
-              "Workers and consumers in Argentina often cannot afford a lawyer just to calculate what they are owed or write a telegram or a cartas documento.",
+              "Workers and consumers in Argentina often cannot afford a lawyer just to calculate what they are owed or write a telegram or a carta documento.",
             approach:
               "19 guides, a calculator for dismissal without cause, resignation and dismissal with cause under Law 27.802 (with credit updating by IPC + 3% or the BCRA passive rate), and 31 templates with fill-in fields, preview and Word download. Accounts, a free quota, a subscription and pay-per-document run on Firebase and Mercado Pago.",
             decisions: [
@@ -621,20 +616,32 @@ export const content: Record<Locale, Content> = {
       educationLabel: "Education",
       items: [
         {
-          period: "2020 — present",
-          title: "AI-Native Web & App Builder (freelance)",
+          period: "Jan 2024 — present",
+          title: "Software Builder (freelance), AI-native",
           org: "Self-employed · Remote",
           body: "Digital products for small businesses, built AI-native: the Zapatería Genaro online store, Encaralo (legal-tech), Digital Assistant (an AI SaaS for Instagram), a redesign of the VIBA Agency website, a costs & pricing tool for a shoe factory, and Harness, an open-source Claude Code + Codex loop.",
         },
         {
-          period: "2010 — present",
-          title: "Independent Attorney",
-          org: "Business, commercial, labor & civil law",
-          body: "Independent practice including commercial law for banking clients. Where I learned rigorous reading, risk analysis and clear communication with non-technical clients.",
+          period: "Jan 2021 — Jun 2024",
+          title: "Backend Developer (freelance)",
+          org: "Independent · Remote",
+          body: "Worked on Jira tickets for another developer. TypeScript, Node.js, React, Next.js, MongoDB/SQL and Python.",
+        },
+        {
+          period: "2014 — Dec 2020",
+          title: "Independent Business Lawyer",
+          org: "Business, commercial & civil law",
+          body: "Contracts, compliance and data protection (Ley 25.326 / GDPR) for companies, including banking clients. Where I learned rigorous reading, risk analysis and clear communication with non-technical clients.",
+        },
+        {
+          period: "2010 — 2013",
+          title: "Lawyer (employed)",
+          org: "Estudio Silva Ortiz",
+          body: "My first years in law, as an employed lawyer at a law firm.",
         },
       ],
       education: [
-        { title: "Full Stack Development", org: "Coderhouse", period: "2021 — 2024" },
+        { title: "Full Stack Development", org: "Coderhouse", period: "2020 — 2024" },
         { title: "Next.js — Intensive Career (cert.)", org: "Coderhouse", period: "2025" },
         { title: "React JS — Intensive Career (cert.)", org: "Coderhouse", period: "2024" },
         { title: "Algorithms in Python", org: "ITMaster Academy", period: "2022 — 2023" },
@@ -654,17 +661,15 @@ export const content: Record<Locale, Content> = {
     },
     contact: {
       eyebrow: "Contact",
-      title: "Have a website, app or automation in mind?",
+      title: "Hiring for a remote role, or have a project in mind?",
       body: "Pick whichever channel suits you. I answer in English or Spanish, usually within a day.",
-      upwork: "Upwork profile",
       resumeLabel: "Download resume (PDF)",
       channels: [
         { label: "Email", value: "andreslistorti@gmail.com", href: "mailto:andreslistorti@gmail.com" },
         { label: "LinkedIn", value: "in/andres-listorti", href: links.linkedin },
         { label: "GitHub", value: "andresListorti", href: links.github },
-        { label: "Upwork", value: "Freelancer profile", href: links.upwork },
-        { label: "Workana", value: "Freelancer profile", href: links.workana },
         { label: "WhatsApp", value: "+54 9 11 2532-6630", href: links.whatsapp },
+        { label: "Upwork", value: "For freelance projects", href: links.upwork },
       ],
     },
     footer: { built: "Orchestrated with Claude Code, built with Next.js, deployed on Vercel." },
@@ -674,7 +679,7 @@ export const content: Record<Locale, Content> = {
     meta: {
       title: `${NAME} — Ingeniero Full Stack AI-Native`,
       description:
-        "Creador AI-native y abogado en Buenos Aires. Sitios web, apps a medida para tu negocio, asistentes y automatizaciones con IA, hechos rápido con las últimas herramientas.",
+        "Ingeniero Full Stack AI-Native en Buenos Aires. Sitios web, apps a medida para tu negocio, asistentes y automatizaciones con IA, hechos rápido con las últimas herramientas.",
       ogLocale: "es_AR",
     },
     nav: [
@@ -687,8 +692,7 @@ export const content: Record<Locale, Content> = {
       { href: "#contact", label: "Contacto" },
     ],
     ui: {
-      hireMe: "Contratame",
-      hireOptions: { upwork: "Contratame en Upwork", workana: "Contratame en Workana" },
+      contactMe: "Contactame",
       toTop: "volver arriba",
       themeLabel: "Cambiar tema de color",
       langSwitch: "EN",
@@ -696,28 +700,27 @@ export const content: Record<Locale, Content> = {
       sectionsLabel: "Secciones",
     },
     hero: {
-      badge: "Tomando proyectos: webs, apps y automatizaciones con IA",
+      badge: "Disponible para puestos remotos y proyectos",
       role: "Ingeniero full stack AI-native",
       lead: "Construyo sitios web, apps a medida y automatizaciones con las últimas herramientas de IA, para que tengas tu producto funcionando en días o semanas, no meses.",
-      upwork: "Contratame",
+      contact: "Contactame",
       email: "Email",
       resume: "CV",
       location: "Buenos Aires · GMT-3",
     },
     about: {
       eyebrow: "Sobre mí",
-      title: "Un creador de productos que antes fue abogado durante quince años.",
-      p1: "Ejerzo el derecho empresarial desde 2010 y construyo productos digitales desde 2020. Hoy trabajo AI-native: las herramientas de IA hacen la mayor parte de la construcción y yo me hago cargo del resultado, desde el plan hasta el producto funcionando. Trabajo para negocios de cualquier rubro: comercios, servicios, profesionales y startups.",
-      p2: "La formación legal no es un detalle. Por eso defino bien el alcance, pienso en qué puede salir mal y explico las decisiones con claridad a clientes que no son técnicos.",
+      title: "Construyo con IA y me hago cargo del resultado.",
+      p1: "Construyo sitios web, apps a medida y automatizaciones trabajando AI-native: agentes como Claude Code y Codex escriben la mayor parte del código, y yo los dirijo, reviso lo que hacen y respondo por el resultado, desde el plan hasta el producto funcionando. Desarrollo software desde 2020, para negocios de cualquier rubro: comercios, servicios, profesionales y startups.",
+      p2: "Empecé como abogado de empresas, y se nota en cómo trabajo: defino bien el alcance, pienso en qué puede salir mal y explico las decisiones con claridad a quienes no son técnicos.",
       tiles: [
-        { label: "Derecho", value: "Desde 2010", sub: "Derecho empresarial · Universidad de Belgrano" },
         { label: "Productos", value: "Desde 2020", sub: "AI-native · certificaciones React y Next.js" },
+        { label: "Derecho", value: "2010–2020", sub: "Derecho empresarial · Universidad de Belgrano" },
         { label: "Idiomas", value: "Inglés C1 · Español nativo" },
-        { label: "Trabajo con", value: "Next.js · Node · Java/Spring · Firebase" },
+        { label: "Trabajo con", value: "Next.js · Node · Python · Firebase" },
       ],
     },
     stats: [
-      { value: 15, suffix: "+", label: "años ejerciendo derecho empresarial" },
       { value: 6, suffix: "+", label: "años desarrollando software" },
       { value: 3, suffix: "", label: "productos funcionando en producción" },
       { value: 4, suffix: "", label: "agentes de IA en mi flujo diario" },
@@ -738,7 +741,7 @@ export const content: Record<Locale, Content> = {
         { name: "Sitios web y landing pages", body: "Sitios rápidos, pensados para celular y listos para aparecer en Google: desde una landing de una página hasta la web completa de tu empresa con tu dominio.", deliverables: ["online en días, no meses", "SEO y analítica listos", "WhatsApp y formularios conectados"] },
         { name: "Apps a medida para tu negocio", body: "Apps adaptadas a cómo funciona tu negocio: tiendas online, turnos, herramientas de precios y stock, portales de clientes y tableros.", deliverables: ["login, base de datos y panel de administración", "pagos con Mercado Pago o Stripe", "pensadas para tu rubro"] },
         { name: "Asistentes y automatizaciones con IA", body: "Chatbots y agentes que responden a tus clientes, capturan consultas y preparan contenido, con aprobación humana donde importa.", deliverables: ["web, Instagram o WhatsApp", "Gemini, OpenAI o Claude", "humano en el circuito por diseño"] },
-        { name: "Contenido visual con IA y mirada legal", body: "Fotos de producto, piezas para redes y videos cortos hechos con IA, más notas claras sobre datos y términos de servicio de parte de un abogado en ejercicio.", deliverables: ["visuales con Nano Banana y Higgsfield", "cuidado de datos personales (Ley 25.326 / GDPR)", "bilingüe ES / EN"] },
+        { name: "Contenido visual con IA y mirada legal", body: "Fotos de producto, piezas para redes y videos cortos hechos con IA, más notas claras sobre datos y términos de servicio, con formación en derecho empresarial.", deliverables: ["visuales con Nano Banana y Higgsfield", "cuidado de datos personales (Ley 25.326 / GDPR)", "bilingüe ES / EN"] },
       ],
     },
     console: {
@@ -864,7 +867,7 @@ export const content: Record<Locale, Content> = {
           body: "Los clientes y los equipos de compliance necesitan entender qué hace una función de IA. Documento el comportamiento, los límites y las formas de falla en lenguaje claro, en inglés y en español.",
         },
       ],
-      note: "Soy abogado matriculado en Argentina, no un oficial de privacidad certificado; en trabajos regulados colaboro con el equipo legal del cliente.",
+      note: "Soy abogado matriculado en Argentina, hoy sin ejercicio activo, y no un oficial de privacidad certificado; en trabajos regulados colaboro con el equipo legal del cliente.",
     },
     work: {
       eyebrow: "Proyectos destacados",
@@ -1061,20 +1064,32 @@ export const content: Record<Locale, Content> = {
       educationLabel: "Formación",
       items: [
         {
-          period: "2020 — hoy",
-          title: "Creador de webs y apps con IA (freelance)",
+          period: "ene 2024 — hoy",
+          title: "Creador de software AI-native (freelance)",
           org: "Independiente · Remoto",
           body: "Productos digitales para pymes, construidos AI-native: la tienda online de Zapatería Genaro, Encaralo (legal-tech), Digital Assistant (un SaaS de IA para Instagram), el rediseño del sitio de VIBA Agency, una herramienta de costos y precios para una fábrica de calzado y Harness, un ciclo open source de Claude Code + Codex.",
         },
         {
-          period: "2010 — hoy",
-          title: "Abogado independiente",
-          org: "Derecho empresarial, comercial, laboral y civil",
-          body: "Ejercicio independiente, incluido derecho comercial para clientes bancarios. Ahí aprendí la lectura rigurosa, el análisis de riesgos y la comunicación clara con clientes no técnicos.",
+          period: "ene 2021 — jun 2024",
+          title: "Desarrollador backend (freelance)",
+          org: "Independiente · Remoto",
+          body: "Trabajé en tickets de Jira para otro desarrollador. TypeScript, Node.js, React, Next.js, MongoDB/SQL y Python.",
+        },
+        {
+          period: "2014 — dic 2020",
+          title: "Abogado de empresas independiente",
+          org: "Derecho empresarial, comercial y civil",
+          body: "Contratos, compliance y protección de datos (Ley 25.326 / GDPR) para empresas, incluidos clientes bancarios. Ahí aprendí la lectura rigurosa, el análisis de riesgos y la comunicación clara con clientes no técnicos.",
+        },
+        {
+          period: "2010 — 2013",
+          title: "Abogado en relación de dependencia",
+          org: "Estudio Silva Ortiz",
+          body: "Mis primeros años en la abogacía, como abogado de un estudio jurídico.",
         },
       ],
       education: [
-        { title: "Desarrollo Full Stack", org: "Coderhouse", period: "2021 — 2024" },
+        { title: "Desarrollo Full Stack", org: "Coderhouse", period: "2020 — 2024" },
         { title: "Next.js — Carrera intensiva (cert.)", org: "Coderhouse", period: "2025" },
         { title: "React JS — Carrera intensiva (cert.)", org: "Coderhouse", period: "2024" },
         { title: "Algoritmos en Python", org: "ITMaster Academy", period: "2022 — 2023" },
@@ -1094,17 +1109,15 @@ export const content: Record<Locale, Content> = {
     },
     contact: {
       eyebrow: "Contacto",
-      title: "¿Tenés en mente una web, una app o una automatización?",
+      title: "¿Buscás sumar a alguien en remoto o tenés un proyecto en mente?",
       body: "Elegí el canal que te quede más cómodo. Respondo en español o inglés, normalmente en el día.",
-      upwork: "Perfil de Upwork",
       resumeLabel: "Descargar CV (PDF)",
       channels: [
         { label: "Email", value: "andreslistorti@gmail.com", href: "mailto:andreslistorti@gmail.com" },
         { label: "LinkedIn", value: "in/andres-listorti", href: links.linkedin },
         { label: "GitHub", value: "andresListorti", href: links.github },
-        { label: "Upwork", value: "Perfil freelance", href: links.upwork },
-        { label: "Workana", value: "Perfil freelance", href: links.workana },
         { label: "WhatsApp", value: "+54 9 11 2532-6630", href: links.whatsapp },
+        { label: "Upwork", value: "Para proyectos freelance", href: links.upwork },
       ],
     },
     footer: { built: "Orquestado con Claude Code, hecho con Next.js, publicado en Vercel." },

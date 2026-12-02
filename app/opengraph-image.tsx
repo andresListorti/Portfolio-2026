@@ -42,7 +42,7 @@ export default function OpengraphImage() {
           <div style={{ fontSize: 76, fontWeight: 700, letterSpacing: -2 }}>{NAME}</div>
           <div style={{ marginTop: 16, fontSize: 34, color: "#5EEAD4" }}>{ROLE}</div>
           <div style={{ marginTop: 28, fontSize: 26, color: "#8B93A7" }}>
-            Next.js · Node · Java/Spring · AI code review · Buenos Aires
+            Next.js · Node · Python · AI code review · Buenos Aires
           </div>
         </div>
       </div>

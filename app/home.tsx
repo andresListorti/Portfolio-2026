@@ -2,7 +2,6 @@ import { ArrowUpRight, Download, FileText, Github, Linkedin, Lock, Mail, Message
 import Image from "next/image";
 import type React from "react";
 import GraphField from "./components/graph-field";
-import HireMenu from "./components/hire-menu";
 import { CountUp, Marquee, Parallax, Reveal, RevealText, ScrollProgress, Spotlight } from "./components/motion-kit";
 import OrchestratorConsole from "./components/orchestrator-console";
 import Pipeline from "./components/pipeline";
@@ -131,17 +130,13 @@ function jsonLd() {
     ],
     knowsLanguage: ["en", "es"],
     knowsAbout: ["AI agents", "Claude Code", "Next.js", "React", "Node.js", "TypeScript", "Websites", "Business apps", "AI automations", "Business law"],
-    sameAs: [links.upwork, links.workana, links.github, links.linkedin],
+    sameAs: [links.upwork, links.github, links.linkedin],
   };
 }
 
 export default function Home({ locale }: { locale: Locale }) {
   const t = content[locale];
   const other: Locale = locale === "en" ? "es" : "en";
-  const hireOptions = [
-    { label: t.ui.hireOptions.upwork, href: links.upwork },
-    { label: t.ui.hireOptions.workana, href: links.workana },
-  ];
   const label = (id: string) => t.nav.find((n) => n.href === `#${id}`)?.label ?? id;
 
   return (
@@ -161,8 +156,7 @@ export default function Home({ locale }: { locale: Locale }) {
         items={t.nav}
         sectionsLabel={t.ui.sectionsLabel}
         topLabel={`${NAME}, ${t.ui.toTop}`}
-        hireMe={t.ui.hireMe}
-        hireOptions={hireOptions}
+        contactMe={t.ui.contactMe}
         resumeHref={links.resume}
         resumeLabel={t.contact.resumeLabel}
         langHref={localePath(other)}
@@ -190,7 +184,9 @@ export default function Home({ locale }: { locale: Locale }) {
                 <p className="mt-5 text-xl font-medium text-fg/85 sm:text-2xl">{t.hero.role}</p>
                 <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted">{t.hero.lead}</p>
                 <div className="mt-9 flex flex-wrap gap-3">
-                  <HireMenu label={t.hero.upwork} options={hireOptions} />
+                  <a href="#contact" className="btn-verdict">
+                    {t.hero.contact}
+                  </a>
                   <a href={`mailto:${links.email}`} className="btn-line bg-ink/60 backdrop-blur">
                     <Mail className="h-4 w-4" /> {t.hero.email}
                   </a>
@@ -220,9 +216,9 @@ export default function Home({ locale }: { locale: Locale }) {
 
         {/* Key numbers */}
         <section aria-label={t.about.title} className="border-y border-line/70 bg-ink/70 backdrop-blur-sm">
-          <dl className="mx-auto grid max-w-page grid-cols-2 px-4 sm:px-6 lg:grid-cols-4">
+          <dl className="mx-auto grid max-w-page grid-cols-1 px-4 sm:grid-cols-3 sm:px-6">
             {t.stats.map((s, i) => (
-              <Reveal key={s.label} delay={i * 0.08} className="border-line/70 py-8 pr-4 [&:not(:first-child)]:lg:border-l [&:not(:first-child)]:lg:pl-8">
+              <Reveal key={s.label} delay={i * 0.08} className="border-line/70 py-8 pr-4 [&:not(:first-child)]:sm:border-l [&:not(:first-child)]:sm:pl-8">
                 <div className="flex flex-col-reverse">
                   <dt className="mt-2 max-w-[14rem] text-sm text-muted">{s.label}</dt>
                   <dd className="text-5xl font-semibold tracking-tight text-fg sm:text-6xl">
