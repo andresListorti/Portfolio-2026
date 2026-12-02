@@ -234,7 +234,7 @@ export const content: Record<Locale, Content> = {
     meta: {
       title: `${NAME} — AI-Native Full Stack Engineer`,
       description:
-        "AI-native builder and lawyer in Buenos Aires. Websites, custom business apps, AI assistants and automations, built fast with the latest AI tools.",
+        "AI-Native Full Stack Engineer in Buenos Aires. Websites, custom business apps, AI assistants and automations, built fast with the latest AI tools.",
       ogLocale: "en_US",
     },
     nav: [
